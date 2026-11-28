@@ -107,7 +107,7 @@ def main(script, timing, fmt, thumb, out):
             sx, sy = crop_png(f'{wd}/s{ci}_{j}_full.png', f'{wd}/s{ci}_{j}.png'); ov.append(('sub', f'{wd}/s{ci}_{j}.png', sx, sy, a, b))
         last = 'bg'
         for k, (_, p, x, y, a, b) in enumerate(ov):
-            args += ['-loop', '1', '-framerate', str(FPS), '-t', f'{D:.3f}', '-i', p]
+            args += ['-loop', '1', '-framerate', '1', '-t', f'{D+1:.3f}', '-i', p]
             nxt = f'o{k}'
             fl.append(f"[{last}][{idx}:v]overlay={x}:{y}:enable='between(t,{a:.3f},{b:.3f})'[{nxt}]"); last = nxt; idx += 1
         fl.append(f'[{last}]fade=t=in:st=0:d=0.3,format=yuv420p[v]')
