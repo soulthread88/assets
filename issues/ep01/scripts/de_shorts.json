@@ -1,0 +1,93 @@
+{
+ "id": "issue-ep14-shorts-de",
+ "lang": "de",
+ "title": "Urteil verloren, Richter anzeigen? Südkoreas Rechtsbeugung nach 9 Monaten",
+ "thumb": {
+  "kicker": "ISSUES EP01",
+  "line1": "Urteil verloren,",
+  "line2": "Richter anzeigen?",
+  "badge": "14.825 Beschuldigte · 0 verurteilt"
+ },
+ "chapters": [
+  {
+   "title": "ISSUES EP01",
+   "visuals": [
+    "gavel"
+   ],
+   "card": "Urteil verloren?\nRichter anzeigen?",
+   "text": "Was wäre, wenn man einen Richter anzeigen könnte, nur weil einem das Urteil nicht gefällt? Genau das passiert gerade in Südkorea."
+  },
+  {
+   "title": "Das Gesetz",
+   "visuals": [
+    "law_book"
+   ],
+   "card": "Strafgesetzbuch Art. 123-2\nBis zu 10 Jahre Haft",
+   "text": "Seit dem 12. März kennt Südkorea den Straftatbestand der Rechtsbeugung. Richter, Staatsanwälte und Polizisten, die das Recht absichtlich beugen, um jemanden zu begünstigen oder zu schädigen, drohen bis zu zehn Jahre Haft."
+  },
+  {
+   "title": "Drei Bedingungen",
+   "visuals": [
+    "scales"
+   ],
+   "card": "1. Strafsachen\n2. Wissentlich\n3. Mit Absicht",
+   "text": "Doch die Hürde ist hoch. Es muss eine Strafsache sein, die Person muss wissentlich handeln und jemanden begünstigen oder schädigen wollen. Vertretbare Ermessensentscheidungen sind nicht strafbar."
+  },
+  {
+   "title": "Die Zahlen",
+   "visuals": [
+    "chart"
+   ],
+   "card": "Stand 12. Oktober\n14.825 Personen",
+   "text": "Trotzdem explodierten die Anzeigen. Mit Stand 12. Oktober waren 14.825 Personen betroffen, darunter 4.355 Polizisten, 1.066 Staatsanwälte und 877 Richter."
+  },
+  {
+   "title": "Mehr als die Hälfte",
+   "visuals": [
+    "question"
+   ],
+   "card": "56,3 % fielen gar nicht\nunter das Gesetz",
+   "text": "Die Überraschung: 56,3 Prozent waren weder Richter noch Staatsanwälte noch Polizisten. Das Gesetz konnte für sie nie gelten."
+  },
+  {
+   "title": "Echte Fälle",
+   "visuals": [
+    "mailbox"
+   ],
+   "card": "Eine Person zeigte\nrund 800 Menschen an",
+   "text": "Eine einzelne Person zeigte rund 800 Menschen auf einmal an. Aktionäre zeigten einen Richter nach einem Teilfreispruch an, und Polizisten, die Anzeigen zurückwiesen, wurden selbst angezeigt."
+  },
+  {
+   "title": "Fall Nr. 1",
+   "visuals": [
+    "courthouse"
+   ],
+   "card": "Anzeige gegen den Gerichtspräsidenten\nAm 2. Juli zurückgewiesen",
+   "text": "Die allererste Anzeige gegen den Präsidenten des Obersten Gerichtshofs Cho Heedae wurde am 2. Juli zurückgewiesen. Das Urteil stammte aus der Zeit vor dem Gesetz, und Strafen dürfen nicht rückwirken."
+  },
+  {
+   "title": "Das Ergebnis",
+   "visuals": [
+    "magnifier"
+   ],
+   "card": "Meist eingestellt\nKeine bestätigte Verurteilung",
+   "text": "Die meisten Verfahren wurden eingestellt, eine Verurteilung ist bisher nicht bestätigt. Das Gesetz kam zusammen mit Verfassungsbeschwerden gegen Urteile und einem auf 26 Richter wachsenden Obersten Gerichtshof."
+  },
+  {
+   "title": "Pro und Contra",
+   "visuals": [
+    "lady_justice"
+   ],
+   "card": "Verantwortung?\nOder Flut von Anzeigen?",
+   "text": "Befürworter sagen, die Justiz müsse endlich Rechenschaft ablegen. Kritiker sagen, Richter könnten nicht mehr frei entscheiden."
+  },
+  {
+   "title": "Fazit",
+   "visuals": [
+    "sky"
+   ],
+   "card": "Die ganze Analyse\nim langen Video",
+   "text": "Beschuldigt zu sein ist nicht dasselbe wie schuldig zu sein. Was meinen Sie? Die ganze Analyse sehen Sie im langen Video von Issues."
+  }
+ ]
+}

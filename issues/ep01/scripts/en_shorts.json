@@ -1,0 +1,93 @@
+{
+ "id": "issue-ep14-shorts-en",
+ "lang": "en",
+ "title": "Accuse the judge if you lose? Korea's law distortion crime at 9 months",
+ "thumb": {
+  "kicker": "ISSUES EP01",
+  "line1": "Lose the case,",
+  "line2": "accuse the judge?",
+  "badge": "14,825 accused · 0 convicted"
+ },
+ "chapters": [
+  {
+   "title": "ISSUES EP01",
+   "visuals": [
+    "gavel"
+   ],
+   "card": "Don't like the verdict?\nAccuse the judge?",
+   "text": "What if you could file a criminal complaint against a judge just because you didn't like the verdict? It's happening right now in South Korea."
+  },
+  {
+   "title": "The law",
+   "visuals": [
+    "law_book"
+   ],
+   "card": "Criminal Act Article 123-2\nUp to 10 years in prison",
+   "text": "Since March 12, Korea's Criminal Act has a new crime: law distortion. Judges, prosecutors and police who deliberately twist the law to favor or harm someone can get up to ten years in prison. It covers three kinds of conduct: misapplying the law on purpose, destroying or forging evidence, and convicting someone while knowing there is no lawful evidence."
+  },
+  {
+   "title": "Three conditions",
+   "visuals": [
+    "scales"
+   ],
+   "card": "1. Criminal cases\n2. Knowingly\n3. With a purpose",
+   "text": "But the bar is high. It must be a criminal case, the person must act knowingly, and they must aim to benefit or harm someone. Reasonable judgment calls are not punished. A different reading of the law, on its own, is not a crime."
+  },
+  {
+   "title": "The numbers",
+   "visuals": [
+    "chart"
+   ],
+   "card": "As of Oct. 12\n14,825 people",
+   "text": "Still, complaints exploded. As of October 12, 14,825 people were involved, including 4,355 police officers, 1,066 prosecutors and 877 judges."
+  },
+  {
+   "title": "More than half",
+   "visuals": [
+    "question"
+   ],
+   "card": "56.3% weren't even\ncovered by the law",
+   "text": "Here's the surprise. 56.3 percent of them were not judges, prosecutors or police at all, so the law could never apply to them."
+  },
+  {
+   "title": "Real cases",
+   "visuals": [
+    "mailbox"
+   ],
+   "card": "One person accused\nabout 800 people at once",
+   "text": "One complainant accused about 800 people in a single filing. Shareholders accused a judge after a partial acquittal, and police who dismissed complaints were accused in turn."
+  },
+  {
+   "title": "Case No. 1",
+   "visuals": [
+    "courthouse"
+   ],
+   "card": "Complaint against the Chief Justice\nDismissed on July 2",
+   "text": "The very first complaint, against Chief Justice Cho Heedae, was dismissed on July 2. The ruling in question came before the law existed, and punishment cannot be retroactive."
+  },
+  {
+   "title": "The result",
+   "visuals": [
+    "magnifier"
+   ],
+   "card": "Most cases closed\nNo conviction confirmed yet",
+   "text": "Most cases have been closed without referral, and no conviction has been confirmed so far. The law came together with constitutional complaints against rulings and a Supreme Court growing to 26 justices."
+  },
+  {
+   "title": "For and against",
+   "visuals": [
+    "lady_justice"
+   ],
+   "card": "Accountability?\nOr a flood of complaints?",
+   "text": "Supporters say the justice system finally has to answer for itself. Critics say judges can no longer rule freely."
+  },
+  {
+   "title": "Wrap-up",
+   "visuals": [
+    "sky"
+   ],
+   "card": "Full analysis\nin our longform video",
+   "text": "Being accused is not the same as being guilty. What do you think? Watch the full analysis in our full-length ISSUES video. Follow ISSUES for the next episode."
+  }
+ ]
+}

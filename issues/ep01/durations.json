@@ -1,0 +1,50 @@
+{
+ "issues-ep01-long-de": {
+  "dur": 4049.6,
+  "mb": 357.7
+ },
+ "issues-ep01-long-en": {
+  "dur": 3468.5,
+  "mb": 408.6
+ },
+ "issues-ep01-long-jp": {
+  "dur": 3972.7,
+  "mb": 376.4
+ },
+ "issues-ep01-long-ko": {
+  "dur": 3091.5,
+  "mb": 364.5
+ },
+ "issues-ep01-shorts-de": {
+  "dur": 176.5,
+  "mb": 63.5
+ },
+ "issues-ep01-shorts-en": {
+  "dur": 160.9,
+  "mb": 58.7
+ },
+ "issues-ep01-shorts-jp": {
+  "dur": 178.5,
+  "mb": 63.6
+ },
+ "issues-ep01-shorts-ko": {
+  "dur": 162.2,
+  "mb": 58.5
+ },
+ "issues-ep01-threads-de": {
+  "dur": 275.6,
+  "mb": 71.2
+ },
+ "issues-ep01-threads-en": {
+  "dur": 233.6,
+  "mb": 60.6
+ },
+ "issues-ep01-threads-jp": {
+  "dur": 295.3,
+  "mb": 77.4
+ },
+ "issues-ep01-threads-ko": {
+  "dur": 269.1,
+  "mb": 69.1
+ }
+}

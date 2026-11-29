@@ -1,0 +1,93 @@
+{
+ "id": "issue-ep14-feed-en",
+ "lang": "en",
+ "title": "Korea's law distortion crime in 8 questions",
+ "thumb": {
+  "kicker": "ISSUE LENS EP14",
+  "line1": "Korea's law distortion crime",
+  "line2": "8 questions,\nanswered",
+  "badge": "Q&A"
+ },
+ "chapters": [
+  {
+   "title": "Intro",
+   "visuals": [
+    "gavel"
+   ],
+   "card": "Korea's law distortion crime\n8 questions",
+   "text": "It's in the news a lot lately: Korea's law distortion crime. Judges, prosecutors and even police officers are being accused, but what kind of law is it? Let's go through it in eight simple questions."
+  },
+  {
+   "title": "Q1",
+   "visuals": [
+    "law_book"
+   ],
+   "card": "Q1. What is this law?",
+   "text": "Question one. What is this law? It is Article 123-2 of the Criminal Act. If judges, prosecutors or investigators in a criminal case knowingly twist the law, or use falsified evidence, to benefit or harm someone, they face up to ten years in prison and suspension of qualifications. Police officers and special judicial police are covered too, and there is no fine."
+  },
+  {
+   "title": "Q2",
+   "visuals": [
+    "scales"
+   ],
+   "card": "Q2. What if a judge departs\nfrom precedent?",
+   "text": "Question two. Is a judge punished for ruling differently from precedent? No. The law says discretionary judgments within the reasonable range of legal interpretation are not punishable, and civil trials are not covered."
+  },
+  {
+   "title": "Q3",
+   "visuals": [
+    "meeting_room"
+   ],
+   "card": "Q3. How did it pass?\n170 present · 163 in favor",
+   "text": "Question three. How did it pass? On February 26, it passed the plenary session with 163 votes in favor out of 170 members present. Just before the vote, the scope was narrowed to criminal cases and a phrase criticized as vague was deleted."
+  },
+  {
+   "title": "Q4",
+   "visuals": [
+    "chart"
+   ],
+   "card": "Q4. How many complaints?\n14,825 people as of Oct. 12",
+   "text": "Question four. How many complaints have there been? As of October 12, there were 1,162 cases involving 14,825 people. Police officers made up the largest group at 4,355, followed by 1,066 prosecutors and 877 judges. But more than half, 8,341 people, were not covered by the law at all."
+  },
+  {
+   "title": "Q5",
+   "visuals": [
+    "magnifier"
+   ],
+   "card": "Q5. Has anyone been punished?\nNo conviction confirmed",
+   "text": "Question five. Has anyone actually been punished? 885 cases were closed, mostly without referral, and no conviction has been confirmed so far. Until early June, not a single case had even been referred to prosecutors."
+  },
+  {
+   "title": "Q6",
+   "visuals": [
+    "courthouse"
+   ],
+   "card": "Q6. What happened to case No. 1?\nChief Justice → dismissed",
+   "text": "Question six. What happened to the first case? The complaint against Chief Justice Cho Heedae, filed on the first day, was dismissed on July 2. The ruling came before the law took effect, so it could not be applied. The complainant claims that this decision is itself law distortion."
+  },
+  {
+   "title": "Q7",
+   "visuals": [
+    "column"
+   ],
+   "card": "Q7. What are the three laws?\nDistortion · Complaints · 26 justices",
+   "text": "Question seven. What are the three judicial laws? Starting the same day, final rulings can be challenged at the Constitutional Court, and the Supreme Court will grow to 26 justices from 2028. Some see wider relief, others fear disputes that never end."
+  },
+  {
+   "title": "Q8",
+   "visuals": [
+    "germany"
+   ],
+   "card": "Q8. What about other countries?\nGerman Criminal Code §339",
+   "text": "Question eight. Do other countries have this kind of law? Germany's Criminal Code Section 339 is the best-known example. But German courts read it very narrowly, punishing only conscious and serious departures from the law. The US, the UK and Japan give judges broad immunity."
+  },
+  {
+   "title": "Wrap-up",
+   "visuals": [
+    "sky"
+   ],
+   "card": "Key point\nAccused ≠ guilty",
+   "text": "There is one key point. Being accused is not the same as being found guilty. Issue Lens will keep watching whether accountability and judicial independence can both be protected."
+  }
+ ]
+}

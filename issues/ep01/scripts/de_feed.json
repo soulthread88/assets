@@ -1,0 +1,93 @@
+{
+ "id": "issue-ep14-feed-de",
+ "lang": "de",
+ "title": "Südkoreas Rechtsbeugung in 8 Fragen",
+ "thumb": {
+  "kicker": "ISSUES EP01",
+  "line1": "Südkoreas Rechtsbeugung",
+  "line2": "8 Fragen,\nbeantwortet",
+  "badge": "Q&A"
+ },
+ "chapters": [
+  {
+   "title": "Intro",
+   "visuals": [
+    "gavel"
+   ],
+   "card": "Südkoreas Rechtsbeugung\n8 Fragen",
+   "text": "Sie ist oft in den Nachrichten: Südkoreas neue Straftat der Rechtsbeugung. Richter, Staatsanwälte und sogar Polizisten werden angezeigt. Aber was für ein Gesetz ist das? Wir klären es in acht einfachen Fragen."
+  },
+  {
+   "title": "F1",
+   "visuals": [
+    "law_book"
+   ],
+   "card": "F1. Was ist das für ein Gesetz?",
+   "text": "Frage eins. Was ist das für ein Gesetz? Es ist Artikel 123-2 des koreanischen Strafgesetzbuchs. Wenn Richter, Staatsanwälte oder Ermittler in einer Strafsache wissentlich das Recht beugen oder gefälschte Beweise verwenden, um jemanden zu begünstigen oder zu schädigen, drohen bis zu zehn Jahre Haft und der Verlust der Amtsfähigkeit. Auch Polizisten sind erfasst, eine Geldstrafe gibt es nicht."
+  },
+  {
+   "title": "F2",
+   "visuals": [
+    "scales"
+   ],
+   "card": "F2. Und wenn ein Richter\nvon der Rechtsprechung abweicht?",
+   "text": "Frage zwei. Wird ein Richter bestraft, der von der bisherigen Rechtsprechung abweicht? Nein. Ermessensentscheidungen im vertretbaren Rahmen der Auslegung sind ausdrücklich ausgenommen, und Zivilverfahren sind nicht erfasst."
+  },
+  {
+   "title": "F3",
+   "visuals": [
+    "meeting_room"
+   ],
+   "card": "F3. Wie wurde es beschlossen?\n170 anwesend · 163 dafür",
+   "text": "Frage drei. Wie wurde es beschlossen? Am 26. Februar stimmten 163 von 170 anwesenden Abgeordneten dafür. Kurz vor der Abstimmung wurde der Anwendungsbereich auf Strafsachen beschränkt und eine als vage kritisierte Formulierung gestrichen."
+  },
+  {
+   "title": "F4",
+   "visuals": [
+    "chart"
+   ],
+   "card": "F4. Wie viele Anzeigen?\n14.825 Personen (12.10.)",
+   "text": "Frage vier. Wie viele Anzeigen gab es? Mit Stand 12. Oktober waren es 1.162 Verfahren mit 14.825 Personen. Die größte Gruppe waren 4.355 Polizisten, dann 1.066 Staatsanwälte und 877 Richter. Mehr als die Hälfte, 8.341 Personen, fiel aber gar nicht unter das Gesetz."
+  },
+  {
+   "title": "F5",
+   "visuals": [
+    "magnifier"
+   ],
+   "card": "F5. Wurde jemand bestraft?\nKeine bestätigte Verurteilung",
+   "text": "Frage fünf. Wurde schon jemand bestraft? 885 Verfahren wurden abgeschlossen, meist durch Einstellung, und eine Verurteilung ist bisher nicht bestätigt. Bis Anfang Juni wurde nicht einmal ein Fall an die Staatsanwaltschaft abgegeben."
+  },
+  {
+   "title": "F6",
+   "visuals": [
+    "courthouse"
+   ],
+   "card": "F6. Was wurde aus Fall Nr. 1?\nGerichtspräsident → zurückgewiesen",
+   "text": "Frage sechs. Was wurde aus dem ersten Fall? Die Anzeige gegen Präsident Cho Heedae vom ersten Tag wurde am 2. Juli zurückgewiesen. Das Urteil stammte aus der Zeit vor dem Gesetz, daher war es nicht anwendbar."
+  },
+  {
+   "title": "F7",
+   "visuals": [
+    "column"
+   ],
+   "card": "F7. Was sind die drei Gesetze?\nRechtsbeugung · Urteilsbeschwerde · 26 Richter",
+   "text": "Frage sieben. Was sind die drei Justizgesetze? Seit demselben Tag können rechtskräftige Urteile beim Verfassungsgericht angegriffen werden, und der Oberste Gerichtshof wächst ab 2028 auf 26 Richter. Die einen sehen mehr Rechtsschutz, die anderen Streit ohne Ende."
+  },
+  {
+   "title": "F8",
+   "visuals": [
+    "germany"
+   ],
+   "card": "F8. Und im Ausland?\nDeutsches StGB § 339",
+   "text": "Frage acht. Gibt es so etwas auch anderswo? Das bekannteste Beispiel ist Paragraf 339 des deutschen Strafgesetzbuchs. Deutsche Gerichte legen ihn aber sehr eng aus und bestrafen nur bewusste und schwere Abweichungen vom Recht. Die USA, Großbritannien und Japan gewähren Richtern weitgehende Immunität."
+  },
+  {
+   "title": "Fazit",
+   "visuals": [
+    "sky"
+   ],
+   "card": "Kernpunkt\nBeschuldigt ≠ schuldig",
+   "text": "Ein Punkt ist entscheidend. Beschuldigt zu sein ist nicht dasselbe wie schuldig gesprochen zu werden. Issues beobachtet weiter, ob Verantwortung und richterliche Unabhängigkeit zugleich geschützt werden können."
+  }
+ ]
+}
