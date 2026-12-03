@@ -65,8 +65,7 @@ def media(url, wd):
 
 # ---------- 2. narration ----------
 def scene_text(L, s, last):
-    t = re.sub(r"\s*[—―]\s*", " ", " ".join(s["text"])).strip()
-    return t
+    return " ".join(s["text"]).strip()  # keep dashes and every sentence's own punctuation
 def tts(L, ep, scenes, wd, speed=1.0):
     cfg = C["langs"][L]; os.makedirs(f"{wd}/tts", exist_ok=True); files = []
     for i, s in enumerate(scenes, 1):
@@ -100,22 +99,51 @@ def chunk(ss, L):
         if out and len(cur) < m * .35 and len(out[-1]) + len(cur) < m * 1.3: out[-1] += sep + cur
         else: out.append(cur)
     return out
-def silences(f):
-    r = subprocess.run(["ffmpeg", "-i", f, "-af", "silencedetect=noise=-32dB:d=0.18", "-f", "null", "-"], capture_output=True, text=True).stderr
-    return [(float(a) + float(b)) / 2 for a, b in zip(re.findall(r"silence_start: ([\d.]+)", r), re.findall(r"silence_end: ([\d.]+)", r))]
+PRE, LEAD = 0.5, 0.55  # captions appear 0.5 s before the words are heard
+_WM = None
+def _sil(f):
+    r = subprocess.run(["ffmpeg", "-nostats", "-i", f, "-af", "silencedetect=noise=-35dB:d=0.15", "-f", "null", "-"], capture_output=True, text=True).stderr
+    return [(-1.0, 0.0)] + list(zip([float(x) for x in re.findall(r"silence_start: (-?[\d.]+)", r)], [float(x) for x in re.findall(r"silence_end: ([\d.]+)", r)]))
+def onsets(f, L, chunks):
+    """Speech start of each chunk: Whisper word timestamps, then snapped to the edge of the pause before it."""
+    global _WM
+    import difflib, numpy as np
+    from faster_whisper import WhisperModel
+    if _WM is None: _WM = WhisperModel("small", device="cpu", compute_type="int8")
+    a = np.frombuffer(subprocess.run(["ffmpeg", "-v", "error", "-i", f, "-ac", "1", "-ar", "16000", "-f", "f32le", "-"], capture_output=True, check=True).stdout, np.float32)
+    segs, _ = _WM.transcribe(a, language={"jp": "ja"}.get(L, L), word_timestamps=True, beam_size=1)
+    norm = lambda x: re.sub(r"[\W_]+", "", x.lower()); wc, ws = [], []
+    for sg in segs:
+        for w in sg.words:
+            for ch in norm(w.word): wc.append(ch); ws.append(w.start)
+    sc, st = [], []
+    for c in chunks: st.append(len(sc)); sc += list(norm(c))
+    m = {}
+    for b in difflib.SequenceMatcher(None, sc, wc, autojunk=False).get_matching_blocks():
+        for k in range(b.size): m[b.a + k] = b.b + k
+    S = _sil(f); out = []
+    for i0 in st:
+        j = next((m[i] for i in range(i0, min(i0 + 12, len(sc))) if i in m), None)
+        if j is None: out.append(None); continue
+        x = ws[j]
+        for p, q in S:
+            if p - 0.02 <= x < q - 0.02: x = q; break
+        else:
+            back = [q for p, q in S if x - 0.5 <= q < x]
+            if back: x = max(back)
+        out.append(x)
+    return out
 def timeline(L, scenes, files):
-    lead, tail = C["langs"][L]["gap"]; strip = C["langs"][L].get("strip"); T = []
+    lead, tail = C["langs"][L]["gap"]; lead = max(lead, LEAD); strip = C["langs"][L].get("strip"); T = []
     for i, (s, f) in enumerate(zip(scenes, files), 1):
         text = scene_text(L, s, i == len(scenes))
         if i == len(scenes) and strip: text = re.sub(strip, "", text).strip() or text
-        ch = chunk(sentences(text, L), L); D = dur(f); sil = silences(f); w = [len(c) for c in ch]; acc = 0; b = []
-        for x in w[:-1]:
-            acc += x; est = D * acc / sum(w)
-            cand = [q for q in sil if abs(q - est) < 2.0 and (not b or q > b[-1] + 1.0)]
-            b.append(min(cand, key=lambda q: abs(q - est)) if cand else est)
-        b = [0.0] + b + [D]
-        T.append(dict(n=i, total=len(scenes), novel=s["novel"], loc=s["loc"], h=s["h"], audio=f, a_off=lead, dur=round(lead + D + tail, 3), video=s["video"],
-                      chunks=[dict(text=c, t0=round(lead + b[k], 3), t1=round(lead + b[k + 1], 3)) for k, c in enumerate(ch)]))
+        ch = chunk(sentences(text, L), L); D = dur(f); o = onsets(f, L, ch)
+        for k in range(len(o)):  # fill any unmatched chunk proportionally
+            if o[k] is None: o[k] = D * sum(len(c) for c in ch[:k]) / sum(len(c) for c in ch)
+        dd = round(lead + D + tail, 3); t0 = [max(0.0, round(lead + x - PRE, 3)) for x in o]
+        T.append(dict(n=i, total=len(scenes), novel=s["novel"], loc=s["loc"], h=s["h"], audio=f, a_off=lead, dur=dd, video=s["video"],
+                      chunks=[dict(text=c, t0=t0[k], t1=(round(t0[k + 1] - 0.05, 3) if k + 1 < len(ch) else dd)) for k, c in enumerate(ch)]))
     return T
 def total_sec(T): return C["thumb_sec"] + sum(s["dur"] for s in T) + C["end_sec"]
 
@@ -199,7 +227,7 @@ def render(L, ep, T, wd, thumb):
         fc = [f"[0:v]trim=duration={D},setpts=PTS-STARTPTS[bg]", f"[1:v]format=rgba,loop=-1:1:0,fps={FPS},trim=duration={D},fade=in:st=0:d=0.3:alpha=1[ba]", "[bg][ba]overlay=format=auto[x0]"]
         lab = "x0"
         for j, c in enumerate(s["chunks"]):
-            ins += ["-i", f"{d}/s{n:02d}_c{j}.png"]; t0 = max(0.0, c["t0"] - 0.12); t1 = D if j == len(s["chunks"]) - 1 else c["t1"] + 0.3
+            ins += ["-i", f"{d}/s{n:02d}_c{j}.png"]; t0 = c["t0"]; t1 = D if j == len(s["chunks"]) - 1 else c["t1"] + 0.3
             fc += [f"[{j + 2}:v]format=rgba,loop=-1:1:0,fps={FPS},trim=duration={t1 - t0:.3f},fade=in:st=0:d=0.25:alpha=1,setpts=PTS-STARTPTS+{t0:.3f}/TB[c{j}]",
                    f"[{lab}][c{j}]overlay=eof_action=pass:format=auto[x{j + 1}]"]; lab = f"x{j + 1}"
         fo = f",fade=out:st={D - 0.15:.3f}:d=0.15" if n != last_n else ""

@@ -35,7 +35,10 @@ python3 make_shorts.py --ep 02 --upload /home/claude   # 렌더 후 클론해 �
 - 글자: 본문 77px(1080 기준, 원고 HTML보다 +10pt), 긴 영어 문장만 최소 58px까지 자동 축소
 - 플랫폼 버튼 회피 영역(1080 기준): 위 250 · 아래 460 · 오른쪽 184 · 왼쪽 64px 안쪽에만 글자
 - 나레이션: 한국어 Typecast 인화, 영어 Edge Brian, 일본어 Edge Keita(무료)
+- 자막 타이밍: 음성인식(faster-whisper small)으로 각 자막의 실제 발화 시작을 재고, 그보다 0.5초 먼저 표시 (원문의 마침표·줄표 그대로 유지)
 - 배경: 세로 4K 영상을 1.5배 느리게 반복, 약한 색보정·비네트, 나레이션 −14 LUFS
+
+필요 패키지: `pip install faster-whisper playwright edge-tts` (처음 실행 때 Whisper 모델을 내려받음)
 
 ## 바꾸고 싶을 때 (`config.json`)
 
