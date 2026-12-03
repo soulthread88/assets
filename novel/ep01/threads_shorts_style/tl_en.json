@@ -1,0 +1,209 @@
+{
+ "cover_end": 3.072,
+ "end_start": 137.716,
+ "total": 142.533,
+ "pages": [
+  {
+   "n": 1,
+   "total": 5,
+   "page": 1,
+   "novel": false,
+   "loc": "Washington, D.C. · Feb. 27, 3:38 p.m. EST",
+   "h": "",
+   "media": "img_b2_prep",
+   "alt": false,
+   "start": 3.072,
+   "dur": 30.404,
+   "chunks": [
+    {
+     "text": "At 3:38 p.m. Eastern time on February 27, President Trump ordered Operation Epic Fury to go.",
+     "t0": 0.3,
+     "t1": 8.695
+    },
+    {
+     "text": "Through January and February the United States had massed its largest force in the Middle East since the 2003 invasion of Iraq.",
+     "t0": 8.695,
+     "t1": 16.543
+    },
+    {
+     "text": "Nuclear talks ran all through February. The ships kept arriving while the table was still open.",
+     "t0": 16.543,
+     "t1": 23.17
+    },
+    {
+     "text": "Someone in Tehran must have believed it was a show of force to win at the table. That belief was wrong.",
+     "t0": 23.17,
+     "t1": 30.104
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "total": 5,
+   "page": 12,
+   "novel": true,
+   "loc": "Eastern Mediterranean · bridge of the USS Gerald R. Ford",
+   "h": "Still Hands",
+   "media": "img_ford_deck",
+   "alt": false,
+   "start": 33.476,
+   "dur": 25.868,
+   "chunks": [
+    {
+     "text": "Captain Marcus Webb had gone twenty-six hours without sleep.",
+     "t0": 0.3,
+     "t1": 4.899
+    },
+    {
+     "text": "When the last aircraft of the first wave left the electromagnetic catapult, his hands on the bridge were perfectly still.",
+     "t0": 4.899,
+     "t1": 12.849
+    },
+    {
+     "text": "The stiller the hands, the worse the storm inside.",
+     "t0": 12.849,
+     "t1": 16.218
+    },
+    {
+     "text": "Two weeks ago this ship had been in the Caribbean.",
+     "t0": 16.218,
+     "t1": 19.633
+    },
+    {
+     "text": "Twelve feet to his left, AP war correspondent Sarah Callahan had her camera up.",
+     "t0": 19.633,
+     "t1": 25.568
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "total": 5,
+   "page": 13,
+   "novel": true,
+   "loc": "Eastern Mediterranean · bridge of the USS Gerald R. Ford",
+   "h": "",
+   "media": "img_ford_deck",
+   "alt": true,
+   "start": 59.344,
+   "dur": 26.996,
+   "chunks": [
+    {
+     "text": "Admiral Rees came up on video from Bahrain.",
+     "t0": 0.3,
+     "t1": 3.887
+    },
+    {
+     "text": "“We’ve got a Republic of Korea Navy liaison officer here.",
+     "t0": 3.887,
+     "t1": 8.078
+    },
+    {
+     "text": "His exact words: ‘We are witnesses to history.’” At his monitor, Lieutenant Kim Junho remembered the photographs of Operation Chromite at Incheon.",
+     "t0": 8.078,
+     "t1": 18.85
+    },
+    {
+     "text": "“Tell him,” Webb said, “we hope we get this right.” Beside him Sarah Callahan’s shutter clicked quietly.",
+     "t0": 18.85,
+     "t1": 26.696
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "total": 5,
+   "page": 14,
+   "novel": true,
+   "loc": "Langley, Virginia · CIA Iran Operations Center",
+   "h": "Two Hometowns",
+   "media": "vid_analyst",
+   "alt": false,
+   "start": 86.34,
+   "dur": 26.948,
+   "chunks": [
+    {
+     "text": "Dr. Leila Shirazi had been in this room for nineteen hours.",
+     "t0": 0.3,
+     "t1": 5.019
+    },
+    {
+     "text": "An analyst born in Shiraz, Iran, in 1988. Seven months ago she had written a classified report.",
+     "t0": 5.019,
+     "t1": 12.545
+    },
+    {
+     "text": "The only intervention capable of changing the trajectory is kinetic intervention.",
+     "t0": 12.545,
+     "t1": 18.067
+    },
+    {
+     "text": "When she wrote that sentence she knew what she was justifying.",
+     "t0": 18.067,
+     "t1": 21.939
+    },
+    {
+     "text": "Now her sentence was burning on three screens as columns of smoke.",
+     "t0": 21.939,
+     "t1": 26.648
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "total": 5,
+   "page": 15,
+   "novel": true,
+   "loc": "Langley, Virginia · CIA Iran Operations Center",
+   "h": "",
+   "media": "vid_analyst",
+   "alt": true,
+   "start": 113.288,
+   "dur": 24.428,
+   "chunks": [
+    {
+     "text": "The center screen showed the Evin district of Tehran. It was where her aunt Fereshte lived.",
+     "t0": 0.3,
+     "t1": 6.746
+    },
+    {
+     "text": "A woman who made tea with rose petals. There was a column of smoke on that screen now.",
+     "t0": 6.746,
+     "t1": 12.523
+    },
+    {
+     "text": "Leila did not cry. She spoke without a sound. I am sorry. I believe this is necessary.",
+     "t0": 12.523,
+     "t1": 19.75
+    },
+    {
+     "text": "I am so sorry. No one in the room knew what had just happened.",
+     "t0": 19.75,
+     "t1": 24.128
+    }
+   ]
+  }
+ ],
+ "ui": {
+  "html_lang": "en",
+  "brand_left": "WAR NOVEL",
+  "l1": "Epic Fury",
+  "l2": "Night Over Hormuz",
+  "headline": "Episode 1 — The Day the Walls Came Down",
+  "ep_badge": "EP 01",
+  "sit": "FICTION · SITUATION REPORT",
+  "breaking": "FICTION BREAKING",
+  "ticker": "KEY EVENTS",
+  "cover_top": "EPIC FURY · NIGHT OVER HORMUZ",
+  "cover_kind": "NOVEL",
+  "disclaimer": "A novel inspired by real events. Characters and dialogue are invented.",
+  "title": "Epic Fury: Night Over Hormuz — Episode 1: The Day the Walls Came Down",
+  "rep": "Replace",
+  "dele": "Delete",
+  "aria": "Play narration",
+  "novideo": "Your browser does not support embedded video.",
+  "light": "☀ Light",
+  "dark": "🌙 Dark",
+  "fictional": "a fictional event"
+ }
+}
