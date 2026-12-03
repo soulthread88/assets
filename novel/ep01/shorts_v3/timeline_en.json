@@ -1,0 +1,195 @@
+[
+ {
+  "kind": "cover",
+  "audio": "/home/claude/audio/novel/ep01/en_v2/ep01_en_cover_shorts.mp3",
+  "a_off": 0.5,
+  "dur": 3.536,
+  "media": [
+   "img:img_spruance"
+  ]
+ },
+ {
+  "kind": "news",
+  "n": 1,
+  "idx": 1,
+  "total": 5,
+  "loc": "Washington, D.C. · Feb. 27, 3:38 p.m. EST",
+  "h2": null,
+  "audio": "/home/claude/audio/novel/ep01/en_v2/ep01_en_p01.mp3",
+  "a_off": 0.35,
+  "dur": 30.204,
+  "media": [
+   "battleship",
+   "img:img_b2_prep"
+  ],
+  "chunks": [
+   {
+    "text": "At 3:38 p.m. Eastern time on February 27, President Trump ordered Operation Epic Fury to go.",
+    "t0": 0.35,
+    "t1": 8.245
+   },
+   {
+    "text": "Through January and February the United States had massed its largest force in the Middle East since the 2003 invasion of Iraq.",
+    "t0": 8.245,
+    "t1": 16.093
+   },
+   {
+    "text": "Nuclear talks ran all through February. The ships kept arriving while the table was still open.",
+    "t0": 16.093,
+    "t1": 22.717
+   },
+   {
+    "text": "Someone in Tehran must have believed it was a show of force to win at the table. That belief was wrong.",
+    "t0": 22.717,
+    "t1": 29.654
+   }
+  ]
+ },
+ {
+  "kind": "news",
+  "n": 2,
+  "idx": 2,
+  "total": 5,
+  "loc": "Tehran · 9:45 a.m.",
+  "h2": null,
+  "audio": "/home/claude/audio/novel/ep01/en_v2/ep01_en_p02.mp3",
+  "a_off": 0.35,
+  "dur": 33.156,
+  "media": [
+   "jet",
+   "smoke_plume"
+  ],
+  "chunks": [
+   {
+    "text": "At 9:45 a.m. on February 28, America’s Epic Fury and Israel’s Roaring Lion began at the same moment.",
+    "t0": 0.35,
+    "t1": 8.349
+   },
+   {
+    "text": "Tomahawks, B-2 bombers, and about 200 Israeli fighter jets struck the Revolutionary Guards’ command sites, air defenses, and missile bases.",
+    "t0": 8.349,
+    "t1": 20.637
+   },
+   {
+    "text": "Explosions ran through Tehran, Qom, Kermanshah, Isfahan, and Karaj.",
+    "t0": 20.637,
+    "t1": 24.758
+   },
+   {
+    "text": "Israel said that in the first 24 hours it used more than 1,200 bombs on 500 military targets.",
+    "t0": 24.758,
+    "t1": 32.606
+   }
+  ]
+ },
+ {
+  "kind": "news",
+  "n": 3,
+  "idx": 3,
+  "total": 5,
+  "loc": "Tehran · 10:15 a.m.",
+  "h2": null,
+  "audio": "/home/claude/audio/novel/ep01/en_v2/ep01_en_p03.mp3",
+  "a_off": 0.35,
+  "dur": 26.988,
+  "media": [
+   "smoke_tl",
+   "phone"
+  ],
+  "chunks": [
+   {
+    "text": "At 10:15 a.m. the Israeli Air Force struck the Supreme Leader’s residential compound in Tehran. Three meetings were underway beneath that roof.",
+    "t0": 0.35,
+    "t1": 10.091
+   },
+   {
+    "text": "Ali Khamenei and the top military command were killed.",
+    "t0": 10.091,
+    "t1": 13.931
+   },
+   {
+    "text": "That same morning the Iranian prayer-time app BadeSaba was hacked, and one alert went out to every phone: Help has arrived.",
+    "t0": 13.931,
+    "t1": 21.946
+   },
+   {
+    "text": "The Iranian government did not confirm the death until March 1.",
+    "t0": 21.946,
+    "t1": 26.438
+   }
+  ]
+ },
+ {
+  "kind": "news",
+  "n": 4,
+  "idx": 4,
+  "total": 5,
+  "loc": "Minab, southern Iran · morning",
+  "h2": null,
+  "audio": "/home/claude/audio/novel/ep01/en_v2/ep01_en_p04.mp3",
+  "a_off": 0.35,
+  "dur": 25.548,
+  "media": [
+   "bw_storm",
+   "vigil"
+  ],
+  "chunks": [
+   {
+    "text": "That same morning a missile hit the Shajareh Tayyebeh girls’ elementary school in Minab, in southern Iran. Iranian media reported 180 dead.",
+    "t0": 0.35,
+    "t1": 10.771
+   },
+   {
+    "text": "Most of them were children. The Iranian Red Crescent said more than 200 people died on the first day of the war.",
+    "t0": 10.771,
+    "t1": 18.118
+   },
+   {
+    "text": "Attributed to a U.S. Tomahawk, the strike became the single deadliest loss of civilian life in the war.",
+    "t0": 18.118,
+    "t1": 24.998
+   }
+  ]
+ },
+ {
+  "kind": "news",
+  "n": 5,
+  "idx": 5,
+  "total": 5,
+  "loc": "Tehran · Bahrain · 12:35 p.m.",
+  "h2": null,
+  "audio": "/home/claude/audio/novel/ep01/en_v2/ep01_en_p05.mp3",
+  "a_off": 0.35,
+  "dur": 31.812,
+  "media": [
+   "city_night",
+   "storm_city"
+  ],
+  "chunks": [
+   {
+    "text": "At 12:35 p.m. Iran launched its retaliation, True Promise IV.",
+    "t0": 0.35,
+    "t1": 5.549
+   },
+   {
+    "text": "At 12:56 a U.S. Fifth Fleet facility in Bahrain was hit, and impacts in Israel were confirmed at 1:45 p.m. The attacks spread to Kuwait, Abu Dhabi, Dubai, Riyadh, and Erbil in Iraq.",
+    "t0": 5.549,
+    "t1": 19.644
+   },
+   {
+    "text": "The Revolutionary Guards said they had aimed at Al Udeid in Qatar, Al Dhafra in the UAE, and Fifth Fleet headquarters in Bahrain.",
+    "t0": 19.644,
+    "t1": 31.262
+   }
+  ]
+ },
+ {
+  "kind": "end",
+  "audio": "/home/claude/audio/novel/ep01/en_v2/ep01_en_end.mp3",
+  "a_off": 0.4,
+  "dur": 5.248,
+  "media": [
+   "sunset_sea"
+  ]
+ }
+]

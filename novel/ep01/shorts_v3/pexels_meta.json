@@ -1,0 +1,110 @@
+{
+ "battleship": {
+  "id": 29024430,
+  "url": "https://www.pexels.com/video/aerial-view-of-battleship-at-sunset-29024430/",
+  "author": "JeetsVids",
+  "w": 2160,
+  "h": 3840,
+  "fps": 23.98,
+  "dur": 21
+ },
+ "smoke_plume": {
+  "id": 38281942,
+  "url": "https://www.pexels.com/video/dramatic-wildfire-smoke-clouds-rising-38281942/",
+  "author": "Alex Moliski",
+  "w": 2160,
+  "h": 3840,
+  "fps": 59.94,
+  "dur": 33
+ },
+ "smoke_tl": {
+  "id": 38282646,
+  "url": "https://www.pexels.com/video/dramatic-timelapse-of-wildfire-smoke-plume-38282646/",
+  "author": "Alex Moliski",
+  "w": 2160,
+  "h": 3840,
+  "fps": 59.94,
+  "dur": 14
+ },
+ "phone": {
+  "id": 8060394,
+  "url": "https://www.pexels.com/video/close-up-footage-of-a-cellphone-ringing-8060394/",
+  "author": "Ron Lach",
+  "w": 2160,
+  "h": 4096,
+  "fps": 25.0,
+  "dur": 28
+ },
+ "vigil": {
+  "id": 41364082,
+  "url": "https://www.pexels.com/video/candlelight-vigil-in-misty-twilight-41364082/",
+  "author": "Tafsin Naeem",
+  "w": 2160,
+  "h": 3840,
+  "fps": 29.97,
+  "dur": 15
+ },
+ "bw_storm": {
+  "id": 31319239,
+  "url": "https://www.pexels.com/video/dramatic-black-and-white-storm-clouds-31319239/",
+  "author": "Altaf Shah",
+  "w": 2160,
+  "h": 3840,
+  "fps": 29.97,
+  "dur": 9
+ },
+ "city_night": {
+  "id": 40937394,
+  "url": "https://www.pexels.com/video/stunning-aerial-view-of-cityscape-at-night-40937394/",
+  "author": "Suarez Media",
+  "w": 2160,
+  "h": 3840,
+  "fps": 25.0,
+  "dur": 12
+ },
+ "storm_city": {
+  "id": 32256485,
+  "url": "https://www.pexels.com/video/dramatic-cityscape-with-stormy-skies-timelapse-32256485/",
+  "author": "Physical  Pixel",
+  "w": 2160,
+  "h": 3840,
+  "fps": 30.0,
+  "dur": 17
+ },
+ "sky_blue": {
+  "id": 33705477,
+  "url": "https://www.pexels.com/video/dynamic-cloud-movement-against-blue-sky-33705477/",
+  "author": "Larkkid Dung",
+  "w": 2160,
+  "h": 3840,
+  "fps": 29.0,
+  "dur": 10
+ },
+ "sky_blue2": {
+  "id": 17040692,
+  "url": "https://www.pexels.com/video/blue-sky-and-hurrying-clouds-17040692/",
+  "author": "kokokara",
+  "w": 2160,
+  "h": 3840,
+  "fps": 50.0,
+  "dur": 10
+ },
+ "sunset_sea": {
+  "id": 34584705,
+  "url": "https://www.pexels.com/video/golden-sunset-reflection-on-ocean-waves-34584705/",
+  "author": "Tahir Osman",
+  "w": 2160,
+  "h": 3840,
+  "fps": 30.0,
+  "dur": 9
+ },
+ "jet": {
+  "id": 35129141,
+  "url": "https://www.pexels.com/video/jet-streaking-across-clear-blue-sky-35129141/",
+  "author": "Gabriele Pace",
+  "w": 2160,
+  "h": 3840,
+  "fps": 30.0,
+  "dur": 11
+ }
+}
