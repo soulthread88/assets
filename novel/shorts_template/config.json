@@ -1,0 +1,33 @@
+{
+  "repo_owner": "soulthread88",
+  "target_max_sec": 178,
+  "thumb_sec": 1.0,
+  "end_sec": 3.0,
+  "fps": 30,
+  "size": [2160, 3840],
+  "max_mb": 86,
+  "font_px": {"body": 77, "body_min": 58, "heading": 80, "loc": 40, "pill": 30, "brand": 44},
+  "safe_zone_1080": {"left": 64, "right": 184, "top": 250, "bottom": 460},
+  "langs": {
+    "ko": {"html": "novel_kr_shorts_ep{ep}.html", "tts": "typecast", "voice": "tc_6296a815b958a8ed9610b189", "tc_lang": "kor",
+           "sans": "Noto Sans CJK KR", "serif": "Noto Serif CJK KR", "word_break": "keep-all", "chunk": 50, "gap": [0.3, 0.45],
+           "tag": ["실전 상황", "소설"], "end_title": "{next}화에서<br>계속됩니다", "end_sub": "픽션 · AI 내레이션",
+           "strip": "\\s*1화 끝\\..*$|\\s*\\d+화 끝\\..*$"},
+    "en": {"html": "novel_en_shorts_ep{ep}.html", "tts": "edge", "voice": "en-US-BrianNeural", "rate": -4,
+           "sans": "Inter", "serif": "Noto Serif CJK JP", "word_break": "normal", "chunk": 100, "gap": [0.3, 0.4],
+           "tag": ["SITUATION REPORT", "NOVEL"], "end_title": "Continued in<br>Episode {next}", "end_sub": "Fiction · AI narration",
+           "strip": "\\s*End of Episode.*$"},
+    "jp": {"html": "novel_jp_shorts_ep{ep}.html", "tts": "edge", "voice": "ja-JP-KeitaNeural", "rate": 12,
+           "sans": "Noto Sans CJK JP", "serif": "Noto Serif CJK JP", "word_break": "normal", "chunk": 46, "gap": [0.15, 0.2],
+           "tag": ["戦況", "小説"], "end_title": "第{next}話へ<br>続く", "end_sub": "フィクション · AIナレーション",
+           "strip": "\\s*第.話\\s*完.*$|\\s*第一話.*$"}
+  },
+  "thumb_url": "https://raw.githubusercontent.com/{owner}/imgs/main/novel/ep{ep}/platform_{L}/epic_fury_ep{ep}_shorts_{L}.png",
+  "subscribe_url": "https://raw.githubusercontent.com/{owner}/imgs/main/novel/ep01/shorts_v3/subscribe_n_like.png",
+  "html_url": "https://raw.githubusercontent.com/{owner}/htmls/main/novels/{html}",
+  "upload": {
+    "video": "videos:novel/ep{ep}/platform_{L}/epic_fury_ep{ep}_shorts_{L}.mp4",
+    "srt": "assets:novel/ep{ep}/platform_{L}/epic_fury_ep{ep}_shorts_{L}.srt",
+    "audio": "audio:novel/ep{ep}/shorts/{tl}_{n}.mp3"
+  }
+}
