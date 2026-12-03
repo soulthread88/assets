@@ -1,0 +1,362 @@
+{
+ "ko": [
+  {
+   "novel": false,
+   "loc": "워싱턴 D.C. · 상황실 · 02:00",
+   "h": "명령이 떨어지다",
+   "text": [
+    "백악관 상황실의 불은 여섯 시간째 꺼지지 않았다. 대통령은 단 한마디로 작전명 '장대한 분노'의 개시를 승인했다. 되돌릴 수 없는 문이, 방금 열렸다."
+   ],
+   "video": "https://soulthread88.github.io/videos/novel/s01_crisis_command_center.mp4"
+  },
+  {
+   "novel": false,
+   "loc": "테헤란 · 09:45",
+   "h": "첫 섬광",
+   "text": [
+    "테헤란 상공에 첫 섬광이 번쩍였다. 미·이스라엘 합동 공군이 이란 서부 방공망을 정밀 타격했다. 도시는 아직 그 의미를 알지 못한 채 잠에서 깨고 있었다."
+   ],
+   "video": "https://soulthread88.github.io/videos/novel/s02_fighter_jet_night.mp4"
+  },
+  {
+   "novel": false,
+   "loc": "호르무즈 해협 · 항모 포드함",
+   "h": "떼 지어 날아오르다",
+   "text": [
+    "같은 시각, 항모 포드함 갑판 위로 드론들이 떼 지어 날아올랐다. 좁은 해협을 지키던 소형 함정들이 하나둘 항로를 이탈했다. 세계 원유의 오분의 일이 지나는 바닷길이 전장이 되고 있었다."
+   ],
+   "video": "https://soulthread88.github.io/videos/novel/s03_carrier_flight_deck.mp4"
+  },
+  {
+   "novel": false,
+   "loc": "테헤란 · 14:17",
+   "h": "지휘부, 침묵하다",
+   "text": [
+    "테헤란 지휘부에 직격 타격이 확인되었다. 최고지도자의 사망은 몇 시간 뒤에야 공식화됐다. 지도부의 침묵은 다음 국면을 예고하고 있었다."
+   ],
+   "video": "https://soulthread88.github.io/videos/novel/s04_gulf_city_skyline.mp4"
+  },
+  {
+   "novel": false,
+   "loc": "바레인 · 카타르 · 이라크 · 16:00",
+   "h": "이란이 답하다",
+   "text": [
+    "이란이 침묵을 깨고 응답했다. 샤하브-3 계열 탄도미사일이 바레인·카타르·이라크 미군 기지를 향해 일제히 발사됐다. 그날의 분노는 아직 끝나지 않았다."
+   ],
+   "video": "https://soulthread88.github.io/videos/novel/s05_missile_launch.mp4"
+  },
+  {
+   "novel": true,
+   "loc": "서울 · 국가위기관리센터",
+   "h": "비상등이 켜지다",
+   "text": [
+    "자정을 넘긴 시각, 지하 벙커에 불이 켜졌다. 스크린 위 붉은 점들이 빠르게 늘어났다. “우리 선박이 몇 척인가?” 열일곱 척. 그중 셋은 이미 응답이 끊긴 상태였다."
+   ],
+   "video": "https://soulthread88.github.io/videos/novel/s06_bunker_control_room.mp4"
+  },
+  {
+   "novel": true,
+   "loc": "호르무즈 · 유조선 한빛호",
+   "h": "좌초된 배",
+   "text": [
+    "한빛호 갑판 위로 예광탄이 스쳤다. 엔진은 세 시간째 멈춰 있었다. “본사, 응답 바람.” 돌아오는 건 침묵뿐이었다. 선원들은 구명조끼를 입은 채 말없이 모여 있었다."
+   ],
+   "video": "https://soulthread88.github.io/videos/novel/s07_oil_tanker_night.mp4"
+  },
+  {
+   "novel": true,
+   "loc": "부산 · 해군작전사령부",
+   "h": "출항 명령",
+   "text": [
+    "박 함장은 명령서를 두 번 읽었다. 세종대왕함, 즉시 출항. 임무는 단순했다 — 자국 선박의 안전 확보. 그 바다는 이미 전장이었다. “30분 내 출항 가능합니다.”"
+   ],
+   "video": "https://soulthread88.github.io/videos/novel/s08_destroyer_pier.mp4"
+  },
+  {
+   "novel": true,
+   "loc": "워싱턴 D.C. · 동맹국 화상회의",
+   "h": "같은 배를 탄 사람들",
+   "text": [
+    "각국 대표들의 얼굴이 화면에 격자로 떠올랐다. “호르무즈는 최소 72시간 폐쇄됩니다.” 한국 대표단 자리의 실무자는 조용히 메모를 이어갔다. 숫자로 다 담을 수 없는 파장이었다."
+   ],
+   "video": "https://soulthread88.github.io/videos/novel/s09_video_conference.mp4"
+  },
+  {
+   "novel": true,
+   "loc": "서울 · 광화문 전광판",
+   "h": "잠들지 못하는 도시",
+   "text": [
+    "편의점 앞, 몇 사람이 모여 속보를 보고 있었다. 전광판 유가 그래프가 가파르게 치솟았다. “저기서 또 전쟁이라니…” 도시의 불빛 아래, 공기는 분명 달라져 있었다."
+   ],
+   "video": "https://soulthread88.github.io/videos/novel/s10_city_square_billboard.mp4"
+  },
+  {
+   "novel": true,
+   "loc": "호르무즈 해협 인근 해상",
+   "h": "어둠 속의 항적",
+   "text": [
+    "세종대왕함은 등화관제를 유지한 채 나아갔다. “미상 소형 선박 다수, 접근 중.” 레이더 위 점들이 천천히 대형을 갖췄다. 함교 안 모두가 숨을 죽였다."
+   ],
+   "video": "https://soulthread88.github.io/videos/novel/s11_warship_ops_room.mp4"
+  },
+  {
+   "novel": true,
+   "loc": "유조선 한빛호",
+   "h": "깜빡이는 불빛",
+   "text": [
+    "한빛호의 비상 신호탄이 밤하늘을 갈랐다. “위치 발신 중. 접근 선박 다수.” 그 순간, 세종대왕함 레이더에도 같은 신호가 잡혔다. “전속력으로.” 함이 어둠 속으로 파고들었다."
+   ],
+   "video": "https://soulthread88.github.io/videos/novel/s12_tanker_flare.mp4"
+  },
+  {
+   "novel": true,
+   "loc": "호르무즈 해협 · 동틀 무렵",
+   "h": "성벽이 무너진 날",
+   "text": [
+    "세종대왕함이 한빛호 곁에 닿았을 때, 하늘은 이미 밝아오고 있었다. 하루 만에 지도자가 죽고, 해협이 전장이 되었다. 오랫동안 견고해 보였던 성벽 하나가 이 밤, 조용히 무너져 내렸다.",
+    "— 1화 끝. 2화에서 계속됩니다. —"
+   ],
+   "video": "https://soulthread88.github.io/videos/novel/s13_sunrise_ship.mp4"
+  }
+ ],
+ "en": [
+  {
+   "novel": false,
+   "loc": "Washington, D.C. · The Situation Room · 02:00",
+   "h": "The Order Is Given",
+   "text": [
+    "The lights in the Situation Room hadn't gone dark in six hours. The President gave the order in one word: Operation EPIC FURY was live. A door had just opened that wasn't going to close again."
+   ],
+   "video": "https://soulthread88.github.io/videos/novel/s01_crisis_command_center.mp4"
+  },
+  {
+   "novel": false,
+   "loc": "Tehran, Iran · 09:45",
+   "h": "First Flash Over Tehran",
+   "text": [
+    "The first flash lit the sky over Tehran. A joint U.S.-Israeli air campaign opened on Iran's western air defenses. The city was only just waking up — it had no idea yet what that meant."
+   ],
+   "video": "https://soulthread88.github.io/videos/novel/s02_fighter_jet_night.mp4"
+  },
+  {
+   "novel": false,
+   "loc": "Strait of Hormuz · Carrier USS Gerald R. Ford",
+   "h": "Drones Off the Deck",
+   "text": [
+    "Drones rose in swarms off the carrier's deck. The patrol craft guarding the strait peeled away, one after another. One-fifth of the world's seaborne oil passes through these waters. It was a battlefield now."
+   ],
+   "video": "https://soulthread88.github.io/videos/novel/s03_carrier_flight_deck.mp4"
+  },
+  {
+   "novel": false,
+   "loc": "Tehran, Iran · 14:17",
+   "h": "The Bunker Falls Silent",
+   "text": [
+    "A direct strike hit Iran's command leadership. Confirmation the Supreme Leader was dead wouldn't come for hours. The silence at the top was itself a warning of what came next."
+   ],
+   "video": "https://soulthread88.github.io/videos/novel/s04_gulf_city_skyline.mp4"
+  },
+  {
+   "novel": false,
+   "loc": "Bahrain · Qatar · Iraq · 16:00",
+   "h": "Iran Answers",
+   "text": [
+    "Iran broke its silence. Shahab-3-class missiles rose in salvos against U.S. bases across Bahrain, Qatar, and Iraq. The day's fury wasn't finished. Not even close."
+   ],
+   "video": "https://soulthread88.github.io/videos/novel/s05_missile_launch.mp4"
+  },
+  {
+   "novel": true,
+   "loc": "Seoul · National Crisis Management Center",
+   "h": "The Alert Lights Come On",
+   "text": [
+    "Past midnight, the bunker's lights snapped on. Red contacts kept multiplying across the strait. “How many of our ships are out there?” Seventeen. Three had already gone dark."
+   ],
+   "video": "https://soulthread88.github.io/videos/novel/s06_bunker_control_room.mp4"
+  },
+  {
+   "novel": true,
+   "loc": "Strait of Hormuz · Oil Tanker M/V Hanbit",
+   "h": "Dead in the Water",
+   "text": [
+    "Tracer fire streaked across Hanbit's deck. The engines had been silent for three hours. “Home office, come in.” Nothing came back but static. Below deck, the crew sat in their life vests, saying nothing."
+   ],
+   "video": "https://soulthread88.github.io/videos/novel/s07_oil_tanker_night.mp4"
+  },
+  {
+   "novel": true,
+   "loc": "Busan · ROK Fleet Command",
+   "h": "Get Underway",
+   "text": [
+    "Captain Park read the order twice. ROKS Sejong the Great — underway immediately. The mission: secure Korean vessels near Hormuz, waters that were already a battlefield. “We can get underway inside thirty minutes.”"
+   ],
+   "video": "https://soulthread88.github.io/videos/novel/s08_destroyer_pier.mp4"
+  },
+  {
+   "novel": true,
+   "loc": "Washington, D.C. · Allied Coalition Call",
+   "h": "All in the Same Boat",
+   "text": [
+    "Faces from a dozen capitals filled the screen in a grid. “We're estimating Hormuz stays closed a minimum of seventy-two hours.” The Korean delegation kept writing, without looking up. The math didn't fit in a column of notes."
+   ],
+   "video": "https://soulthread88.github.io/videos/novel/s09_video_conference.mp4"
+  },
+  {
+   "novel": true,
+   "loc": "Seoul · Gwanghwamun Square",
+   "h": "A City That Can't Sleep",
+   "text": [
+    "A few people gathered outside the convenience store, watching the coverage. The oil-price chart climbed in a steep line. “Another war over there,” someone said. Nobody answered. The air beneath the city lights had changed."
+   ],
+   "video": "https://soulthread88.github.io/videos/novel/s10_city_square_billboard.mp4"
+  },
+  {
+   "novel": true,
+   "loc": "Waters Near the Strait of Hormuz",
+   "h": "Contacts in the Dark",
+   "text": [
+    "Sejong the Great ran dark, pushing toward the strait. “Multiple small surface contacts, closing.” On the radar, scattered points were slowly forming up. On the bridge, every man held his breath."
+   ],
+   "video": "https://soulthread88.github.io/videos/novel/s11_warship_ops_room.mp4"
+  },
+  {
+   "novel": true,
+   "loc": "Oil Tanker M/V Hanbit",
+   "h": "A Blinking Light",
+   "text": [
+    "Hanbit's flare tore across the night sky. “Transmitting position. Multiple contacts approaching.” At that same moment, the identical signal registered on Sejong's radar. “Flank speed.” The destroyer drove into the dark."
+   ],
+   "video": "https://soulthread88.github.io/videos/novel/s12_tanker_flare.mp4"
+  },
+  {
+   "novel": true,
+   "loc": "Strait of Hormuz · First Light",
+   "h": "The Night the Wall Fell",
+   "text": [
+    "By the time Sejong reached Hanbit, the sky had started to pale. In a single day, a head of state was dead and a strait had become a battlefield. Something that had looked unshakeable had come down, quietly, in the dark.",
+    "— End of Episode 1. Continued in Episode 2. —"
+   ],
+   "video": "https://soulthread88.github.io/videos/novel/s13_sunrise_ship.mp4"
+  }
+ ],
+ "jp": [
+  {
+   "novel": false,
+   "loc": "ワシントンD.C.・危機管理室・02:00",
+   "h": "命令、下る",
+   "text": [
+    "危機管理室の灯りは六時間、消えなかった。大統領はたった一言で作戦「エピック・フューリー」の発動を告げた。開いた扉は、もう二度と閉じない。"
+   ],
+   "video": "https://soulthread88.github.io/videos/novel/s01_crisis_command_center.mp4"
+  },
+  {
+   "novel": false,
+   "loc": "テヘラン・09:45",
+   "h": "最初の閃光",
+   "text": [
+    "テヘランの空に最初の閃光が走った。米・イスラエル連合空軍がイラン西部防空網への精密攻撃を開始した。街はまだ、その意味を知らなかった。"
+   ],
+   "video": "https://soulthread88.github.io/videos/novel/s02_fighter_jet_night.mp4"
+  },
+  {
+   "novel": false,
+   "loc": "ホルムズ海峡・空母フォード",
+   "h": "甲板から飛び立つ",
+   "text": [
+    "空母の甲板から無人機が群れをなして飛び立った。海峡を守っていた小型艦艇が次々と航路を離れる。世界の原油輸送の五分の一が通るこの水路が、今や戦場と化していた。"
+   ],
+   "video": "https://soulthread88.github.io/videos/novel/s03_carrier_flight_deck.mp4"
+  },
+  {
+   "novel": false,
+   "loc": "テヘラン・14:17",
+   "h": "指揮壕、沈黙す",
+   "text": [
+    "テヘラン指揮中枢への直撃が確認された。最高指導者の死亡確認には数時間を要した。指導部の沈黙そのものが、次の局面の予兆だった。"
+   ],
+   "video": "https://soulthread88.github.io/videos/novel/s04_gulf_city_skyline.mp4"
+  },
+  {
+   "novel": false,
+   "loc": "バーレーン・カタール・イラク・16:00",
+   "h": "イラン、応戦す",
+   "text": [
+    "イランが沈黙を破った。シャハブ3系列弾道ミサイルがバーレーン・カタール・イラクの米軍基地へ降り注いだ。この日の激怒は、まだ終わっていなかった。"
+   ],
+   "video": "https://soulthread88.github.io/videos/novel/s05_missile_launch.mp4"
+  },
+  {
+   "novel": true,
+   "loc": "ソウル・国家危機管理センター",
+   "h": "警報灯、点る",
+   "text": [
+    "日付が変わった頃、地下壕の灯りが一斉に点いた。スクリーン上の赤い点が急速に増えていく。「我が国の船は何隻いる」十七隻。うち三隻は、すでに応答が途絶えていた。"
+   ],
+   "video": "https://soulthread88.github.io/videos/novel/s06_bunker_control_room.mp4"
+  },
+  {
+   "novel": true,
+   "loc": "ホルムズ海峡・タンカー「ハンビッ号」",
+   "h": "立ち往生",
+   "text": [
+    "ハンビッ号の甲板を曳光弾がかすめた。エンジンは三時間、沈黙している。「本社、応答願う」返るのは沈黙だけ。乗組員は救命胴衣のまま、無言で身を寄せ合っていた。"
+   ],
+   "video": "https://soulthread88.github.io/videos/novel/s07_oil_tanker_night.mp4"
+  },
+  {
+   "novel": true,
+   "loc": "釜山・韓国海軍作戦司令部",
+   "h": "出港命令",
+   "text": [
+    "パク艦長は命令書を二度読んだ。駆逐艦「世宗大王」、直ちに出港。任務は自国船舶の安全確保――だがその海は、すでに戦場だった。「三十分以内に出港可能です」"
+   ],
+   "video": "https://soulthread88.github.io/videos/novel/s08_destroyer_pier.mp4"
+  },
+  {
+   "novel": true,
+   "loc": "ワシントンD.C.・同盟国合同会議",
+   "h": "同じ船に乗る者たち",
+   "text": [
+    "各国代表の顔がスクリーンに格子状に並んだ。「ホルムズ海峡の閉鎖は最短でも七十二時間」韓国代表団の実務者は、顔を上げずメモを取り続けた。数字だけでは語れない衝撃だった。"
+   ],
+   "video": "https://soulthread88.github.io/videos/novel/s09_video_conference.mp4"
+  },
+  {
+   "novel": true,
+   "loc": "ソウル・光化門広場",
+   "h": "眠れない街",
+   "text": [
+    "コンビニ前に数人が集まり、速報を見つめていた。原油価格のグラフが急角度で跳ね上がる。「また、あっちで戦争か」誰も答えなかった。街の灯りの下の空気は、確かに変わっていた。"
+   ],
+   "video": "https://soulthread88.github.io/videos/novel/s10_city_square_billboard.mp4"
+  },
+  {
+   "novel": true,
+   "loc": "ホルムズ海峡付近海域",
+   "h": "闇の中の航跡",
+   "text": [
+    "「世宗大王」は灯火管制を保ったまま海峡へ進んだ。「複数の小型水上目標、接近中」レーダー上の点がゆっくりと隊形を組む。艦橋の全員が息を殺していた。"
+   ],
+   "video": "https://soulthread88.github.io/videos/novel/s11_warship_ops_room.mp4"
+  },
+  {
+   "novel": true,
+   "loc": "タンカー「ハンビッ号」",
+   "h": "明滅する灯",
+   "text": [
+    "ハンビッ号の信号弾が夜空を切り裂いた。「位置発信中。複数目標接近」その瞬間、同じ信号が「世宗大王」のレーダーにも捉えられた。「全速前進」艦は闇の中へ突き進んだ。"
+   ],
+   "video": "https://soulthread88.github.io/videos/novel/s12_tanker_flare.mp4"
+  },
+  {
+   "novel": true,
+   "loc": "ホルムズ海峡・夜明け",
+   "h": "城壁が崩れた夜",
+   "text": [
+    "「世宗大王」がハンビッ号に着いた頃、空は白み始めていた。たった一日で指導者が死に、海峡が戦場と化した。長く揺るぎないと思われた城壁が、この夜、静かに崩れ落ちた。",
+    "― 第一話 完。第二話へ続く。 ―"
+   ],
+   "video": "https://soulthread88.github.io/videos/novel/s13_sunrise_ship.mp4"
+  }
+ ]
+}

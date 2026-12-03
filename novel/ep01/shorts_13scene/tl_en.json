@@ -1,0 +1,335 @@
+[
+ {
+  "n": 1,
+  "novel": false,
+  "loc": "Washington, D.C. · The Situation Room · 02:00",
+  "h": "The Order Is Given",
+  "audio": "tts/en_01.mp3",
+  "a_off": 0.3,
+  "dur": 12.556,
+  "chunks": [
+   {
+    "text": "The lights in the Situation Room hadn't gone dark in six hours.",
+    "t0": 0.3,
+    "t1": 4.264
+   },
+   {
+    "text": "The President gave the order in one word: Operation EPIC FURY was live.",
+    "t0": 4.264,
+    "t1": 8.896
+   },
+   {
+    "text": "A door had just opened that wasn't going to close again.",
+    "t0": 8.896,
+    "t1": 12.156
+   }
+  ]
+ },
+ {
+  "n": 2,
+  "novel": false,
+  "loc": "Tehran, Iran · 09:45",
+  "h": "First Flash Over Tehran",
+  "audio": "tts/en_02.mp3",
+  "a_off": 0.3,
+  "dur": 12.532,
+  "chunks": [
+   {
+    "text": "The first flash lit the sky over Tehran.",
+    "t0": 0.3,
+    "t1": 3.114
+   },
+   {
+    "text": "A joint U.S.-Israeli air campaign opened on Iran's western air defenses.",
+    "t0": 3.114,
+    "t1": 8.049
+   },
+   {
+    "text": "The city was only just waking up it had no idea yet what that meant.",
+    "t0": 8.049,
+    "t1": 12.132
+   }
+  ]
+ },
+ {
+  "n": 3,
+  "novel": false,
+  "loc": "Strait of Hormuz · Carrier USS Gerald R. Ford",
+  "h": "Drones Off the Deck",
+  "audio": "tts/en_03.mp3",
+  "a_off": 0.3,
+  "dur": 13.3,
+  "chunks": [
+   {
+    "text": "Drones rose in swarms off the carrier's deck.",
+    "t0": 0.3,
+    "t1": 3.182
+   },
+   {
+    "text": "The patrol craft guarding the strait peeled away, one after another.",
+    "t0": 3.182,
+    "t1": 7.112
+   },
+   {
+    "text": "One-fifth of the world's seaborne oil passes through these waters. It was a battlefield now.",
+    "t0": 7.112,
+    "t1": 12.9
+   }
+  ]
+ },
+ {
+  "n": 4,
+  "novel": false,
+  "loc": "Tehran, Iran · 14:17",
+  "h": "The Bunker Falls Silent",
+  "audio": "tts/en_04.mp3",
+  "a_off": 0.3,
+  "dur": 10.972,
+  "chunks": [
+   {
+    "text": "A direct strike hit Iran's command leadership.",
+    "t0": 0.3,
+    "t1": 3.122
+   },
+   {
+    "text": "Confirmation the Supreme Leader was dead wouldn't come for hours.",
+    "t0": 3.122,
+    "t1": 6.809
+   },
+   {
+    "text": "The silence at the top was itself a warning of what came next.",
+    "t0": 6.809,
+    "t1": 10.572
+   }
+  ]
+ },
+ {
+  "n": 5,
+  "novel": false,
+  "loc": "Bahrain · Qatar · Iraq · 16:00",
+  "h": "Iran Answers",
+  "audio": "tts/en_05.mp3",
+  "a_off": 0.3,
+  "dur": 12.796,
+  "chunks": [
+   {
+    "text": "Iran broke its silence.",
+    "t0": 0.3,
+    "t1": 2.059
+   },
+   {
+    "text": "Shahab-3-class missiles rose in salvos against U.S. bases across Bahrain, Qatar, and Iraq.",
+    "t0": 2.059,
+    "t1": 8.945
+   },
+   {
+    "text": "The day's fury wasn't finished. Not even close.",
+    "t0": 8.945,
+    "t1": 12.396
+   }
+  ]
+ },
+ {
+  "n": 6,
+  "novel": true,
+  "loc": "Seoul · National Crisis Management Center",
+  "h": "The Alert Lights Come On",
+  "audio": "tts/en_06.mp3",
+  "a_off": 0.3,
+  "dur": 11.812,
+  "chunks": [
+   {
+    "text": "Past midnight, the bunker's lights snapped on. Red contacts kept multiplying across the strait.",
+    "t0": 0.3,
+    "t1": 6.409
+   },
+   {
+    "text": "“How many of our ships are out there?” Seventeen. Three had already gone dark.",
+    "t0": 6.409,
+    "t1": 11.412
+   }
+  ]
+ },
+ {
+  "n": 7,
+  "novel": true,
+  "loc": "Strait of Hormuz · Oil Tanker M/V Hanbit",
+  "h": "Dead in the Water",
+  "audio": "tts/en_07.mp3",
+  "a_off": 0.3,
+  "dur": 13.108,
+  "chunks": [
+   {
+    "text": "Tracer fire streaked across Hanbit's deck. The engines had been silent for three hours.",
+    "t0": 0.3,
+    "t1": 5.549
+   },
+   {
+    "text": "“Home office, come in.” Nothing came back but static.",
+    "t0": 5.549,
+    "t1": 9.042
+   },
+   {
+    "text": "Below deck, the crew sat in their life vests, saying nothing.",
+    "t0": 9.042,
+    "t1": 12.708
+   }
+  ]
+ },
+ {
+  "n": 8,
+  "novel": true,
+  "loc": "Busan · ROK Fleet Command",
+  "h": "Get Underway",
+  "audio": "tts/en_08.mp3",
+  "a_off": 0.3,
+  "dur": 13.828,
+  "chunks": [
+   {
+    "text": "Captain Park read the order twice. ROKS Sejong the Great underway immediately.",
+    "t0": 0.3,
+    "t1": 5.607
+   },
+   {
+    "text": "The mission: secure Korean vessels near Hormuz, waters that were already a battlefield.",
+    "t0": 5.607,
+    "t1": 10.588
+   },
+   {
+    "text": "“We can get underway inside thirty minutes.”",
+    "t0": 10.588,
+    "t1": 13.428
+   }
+  ]
+ },
+ {
+  "n": 9,
+  "novel": true,
+  "loc": "Washington, D.C. · Allied Coalition Call",
+  "h": "All in the Same Boat",
+  "audio": "tts/en_09.mp3",
+  "a_off": 0.3,
+  "dur": 14.044,
+  "chunks": [
+   {
+    "text": "Faces from a dozen capitals filled the screen in a grid.",
+    "t0": 0.3,
+    "t1": 3.793
+   },
+   {
+    "text": "“We're estimating Hormuz stays closed a minimum of seventy-two hours.” The Korean delegation kept writing, without looking up.",
+    "t0": 3.793,
+    "t1": 11.112
+   },
+   {
+    "text": "The math didn't fit in a column of notes.",
+    "t0": 11.112,
+    "t1": 13.644
+   }
+  ]
+ },
+ {
+  "n": 10,
+  "novel": true,
+  "loc": "Seoul · Gwanghwamun Square",
+  "h": "A City That Can't Sleep",
+  "audio": "tts/en_10.mp3",
+  "a_off": 0.3,
+  "dur": 14.26,
+  "chunks": [
+   {
+    "text": "A few people gathered outside the convenience store, watching the coverage.",
+    "t0": 0.3,
+    "t1": 4.605
+   },
+   {
+    "text": "The oil-price chart climbed in a steep line. “Another war over there,” someone said.",
+    "t0": 4.605,
+    "t1": 9.77
+   },
+   {
+    "text": "Nobody answered. The air beneath the city lights had changed.",
+    "t0": 9.77,
+    "t1": 13.86
+   }
+  ]
+ },
+ {
+  "n": 11,
+  "novel": true,
+  "loc": "Waters Near the Strait of Hormuz",
+  "h": "Contacts in the Dark",
+  "audio": "tts/en_11.mp3",
+  "a_off": 0.3,
+  "dur": 12.58,
+  "chunks": [
+   {
+    "text": "Sejong the Great ran dark, pushing toward the strait.",
+    "t0": 0.3,
+    "t1": 3.44
+   },
+   {
+    "text": "“Multiple small surface contacts, closing.” On the radar, scattered points were slowly forming up.",
+    "t0": 3.44,
+    "t1": 9.56
+   },
+   {
+    "text": "On the bridge, every man held his breath.",
+    "t0": 9.56,
+    "t1": 12.18
+   }
+  ]
+ },
+ {
+  "n": 12,
+  "novel": true,
+  "loc": "Oil Tanker M/V Hanbit",
+  "h": "A Blinking Light",
+  "audio": "tts/en_12.mp3",
+  "a_off": 0.3,
+  "dur": 14.788,
+  "chunks": [
+   {
+    "text": "Hanbit's flare tore across the night sky. “Transmitting position.",
+    "t0": 0.3,
+    "t1": 4.453
+   },
+   {
+    "text": "Multiple contacts approaching.” At that same moment, the identical signal registered on Sejong's radar.",
+    "t0": 4.453,
+    "t1": 10.962
+   },
+   {
+    "text": "“Flank speed.” The destroyer drove into the dark.",
+    "t0": 10.962,
+    "t1": 14.388
+   }
+  ]
+ },
+ {
+  "n": 13,
+  "novel": true,
+  "loc": "Strait of Hormuz · First Light",
+  "h": "The Night the Wall Fell",
+  "audio": "tts/en_13.mp3",
+  "a_off": 0.3,
+  "dur": 16.228,
+  "chunks": [
+   {
+    "text": "By the time Sejong reached Hanbit, the sky had started to pale.",
+    "t0": 0.3,
+    "t1": 3.926
+   },
+   {
+    "text": "In a single day, a head of state was dead and a strait had become a battlefield.",
+    "t0": 3.926,
+    "t1": 12.246
+   },
+   {
+    "text": "Something that had looked unshakeable had come down, quietly, in the dark.",
+    "t0": 12.246,
+    "t1": 15.828
+   }
+  ]
+ }
+]
